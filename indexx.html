@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Carta Elegante</title>
+
+<style>
+body{
+    margin:0;
+    background:black;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    font-family:Georgia, serif;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.libro{
+    width:700px;
+    height:520px;
+    background:linear-gradient(135deg,#000000,#4b0f1a);
+    border:3px solid #4b0f1a;
+    box-shadow:0 0 50px rgba(75,15,26,0.9);
+    padding:60px;
+    color:white;
+    position:relative;
+    overflow:hidden;
+}
+
+/* ESPIRALES DECORATIVAS */
+.libro::before,
+.libro::after{
+    content:"❦ ❧ ❦ ❧ ❦";
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    font-size:28px;
+    color:#4b0f1a;
+    opacity:0.7;
+}
+
+.libro::before{ left:10px; writing-mode:vertical-rl; }
+.libro::after{ right:10px; writing-mode:vertical-rl; }
+
+/* PÁGINAS */
+.pagina{
+    display:none;
+    animation:fade 0.8s ease;
+}
+
+.activa{
+    display:block;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:30px;
+    font-size:22px;
+    letter-spacing:2px;
+}
+
+p{
+    line-height:1.8;
+    font-size:17px;
+    text-align:center;
+}
+
+/* CARTA MÁS PEQUEÑA */
+.carta p{
+    font-size:13px;
+}
+
+/* POEMA MÁS PEQUEÑO */
+.poema p{
+    font-size:13px;
+}
+
+.poema h1{
+    font-size:16px;
+}
+
+/* BOTONES */
+.botones{
+    position:absolute;
+    bottom:25px;
+    width:100%;
+    text-align:center;
+}
+
+button{
+    background:#4b0f1a;
+    color:white;
+    border:none;
+    padding:12px 28px;
+    margin:5px;
+    cursor:pointer;
+    font-size:16px;
+    transition:0.3s;
+}
+
+button:hover{
+    background:black;
+    border:1px solid #4b0f1a;
+}
+
+/* BOTON INICIO */
+.inicio-boton{
+    font-size:28px;
+    padding:20px 50px;
+}
+
+@keyframes fade{
+    from{opacity:0; transform:translateY(20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="libro">
+
+    <!-- PAGINA INICIAL -->
+    <div class="pagina activa" style="text-align:center;">
+        <h1>🖤🖤</h1>
+        <button class="inicio-boton" onclick="irPagina(1)">
+            𝕻𝖆𝖗𝖆 𝖙𝖎
+        </button>
+    </div>
+
+    <!-- CARTA -->
+    <div class="pagina carta">
+        <h1>꧁༒𝕥𝕖 𝕒𝕞𝕠 𝕡𝕠𝕣𝕢𝕦𝕖..༒꧂</h1>
+        <p>
+          
+        Te amo porque llegaste sin avisar. Te amo porque me hiciste sentir que valía algo después de tanto tiempo sintiéndome nada.
+        Te amo por la luz que le das a mis días oscuros.
+        Te amo por cómo sonríes, por cómo hablas, por cómo me miras, por la forma en la que me abrazas, por cómo me besas, por cómo me tratas.
+        Te amo por tu forma de ser, por tu personalidad.
+        Te amo por tantas razones que no imaginas las muchas que tengo en mente.
+        Son tantas que no sé ni cómo explicarlas, cómo enumerarlas siquiera.
+        Eres tanto y te ves como si fueras nada, que me dan ganas de amarte más,
+        de esforzarme más para que veas lo mucho que vales.
+        Eres tan especial que no tengo razón para dejarte.
+        Tengo tantas razones para no hacerlo que me quitas las ganas de siquiera pensarlo.
+        Me quitas las ganas de imaginar un futuro en el cual tú y yo no estemos juntos.
+        Discúlpame si te he fallado a veces o si me veo muy intensa.
+        En serio, solo quiero cuidarte. Quiero darte lo mejor.
+        Sé que no soy la persona más madura, pero sí he vivido y aprendido ciertas cosas que podrían servirte.
+        Quiero sumarte, no quiero ser una persona que te reste.
+        En serio, solo lo hago porque te amo y realmente me importas.
+        </p>
+    </div>
+
+    <!-- POEMA -->
+    <div class="pagina poema">
+        <h1>꧁༒𝕥𝕦....༒꧂</h1>
+        <p>
+        
+        Tengo miedo… Miedo de un día despertar y que tu voz no me pertenezca, que tu risa no me busque, que tus manos ya no encuentren las mías.
+        Tengo miedo de perder lo más hermoso que me ha pasado, porque amarte no fue casualidad… fue destino, fue hogar.
+        A veces no soy perfecta, a veces fallo, me enojo, me cierro, pero incluso en mis sombras te elijo.
+        Te elijo cuando estoy bien, y también cuando estoy rota.
+        Quiero mejorar por ti, no porque me lo pidas, sino porque tu amor me inspira a ser más luz, más calma, más fuerte.
+        Si algún día discutimos, yo seguiré queriendo quedarme.
+        Porque amar no es solo lo bonito, es decidir quedarse incluso cuando cuesta.
+        Espero durarte. Espero que me dures.
+        Quiero aportarte paz, quiero sumarte sueños.
+        Te amo como jamás había amado.
+        Con miedo… pero con una decisión más grande que el miedo.
+        Te amo para largo tiempo.
+        Te amo para crecer.
+        Te amo para quedarme.
+        </p>
+    </div>
+
+    <!-- IMAGEN -->
+    <div class="pagina" style="text-align:center;">
+        <h1>Siempre</h1>
+        <img src="https://i.ibb.co/zVB43yKS/image.png"
+             style="width:65%; border:2px solid #4b0f1a;">
+    </div>
+
+    <!-- BOTONES -->
+    <div class="botones">
+        <button onclick="cambiarPagina(-1)">◀</button>
+        <button onclick="cambiarPagina(1)">▶</button>
+    </div>
+
+</div>
+
+<script>
+let paginaActual = 0;
+const paginas = document.querySelectorAll(".pagina");
+
+function cambiarPagina(direccion){
+    paginas[paginaActual].classList.remove("activa");
+    paginaActual += direccion;
+
+    if(paginaActual < 0) paginaActual = 0;
+    if(paginaActual >= paginas.length) paginaActual = paginas.length - 1;
+
+    paginas[paginaActual].classList.add("activa");
+}
+
+function irPagina(numero){
+    paginas[paginaActual].classList.remove("activa");
+    paginaActual = numero;
+    paginas[paginaActual].classList.add("activa");
+}
+</script>
+
+</body>
+</html>
